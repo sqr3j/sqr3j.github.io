@@ -18,3 +18,13 @@ pre {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     background-color: lightskyblue;
 }
+
+ul, ol {
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+ul>li, ol>li {
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
