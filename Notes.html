@@ -38,7 +38,7 @@
 <ol>
     <li><b>Fn + Delete</b> Hold the Fn key and press Delete</li>
     <li><b>Control + D</b> Press Control + D anywhere in macOS text fields (including TextEdit) to delete the character immediately to the right of the cursor</li>
-    <li><b>Delete the next word</b>Press Fn + Option + Delete (or Option + D in some terminals/editors) to delete the entire word to the right of your cursor</li>
+    <li><b>Delete the next word</b> Press Fn + Option + Delete (or Option + D in some terminals/editors) to delete the entire word to the right of your cursor</li>
 </ol>
 
 <h3>Helix Visual Merge Tool (P4Merge) Downloads</h3>
@@ -52,5 +52,40 @@
     <li><b>On an ISO/European Mac keyboard (which has the ± and § key above Tab), **the backtick () is located right next to the left Shift key**, paired with the tilde (~`).</b></li>
 </ol>
 
+<h2>Nov 24'26</h2>
+<p>To open a file or launch TextEdit from the macOS Terminal, use the open command with the -a or -e flag.</p>
+<ul>
+    <li><b>Open any plain text file using the -e shortcut (built-in alias for TextEdit):</b></li>
+    <li>open -e filename.txt
+</li>
+<li><b>Pipe command output directly into a new TextEdit window:</b></li>
+<li>ls -la | open -f (reads from standard input)
+</li>
+</ul>
+
+<h2>Thu Nov 26 09:34:29 CET 2026
+</h2>
+<h2>in finder I do not see hidden folders (starts with a dot) and I want to copy such a folder</h2>
+<h2>Reveal and Copy in Finder</h2>
+<ol>
+    <li>Open the parent folder in Finder.</li>
+    <li>Press <b>Command + Shift + .</b> (period) on your keyboard. Hidden files and folders (like .ssh or .config) will appear grayed out.</li>
+    <li>Copy the folder using <b>Command + C</b> and paste it at the destination with <b>Command + V</b> (or Option + Drag).</li>
+    <li>Press <b>Command + Shift + .</b> again to hide system files once you're done.</li>
+</ol>
+
+<h2>Sun Nov 29 13:18:42 CET 2026
+</h2>
+<h2>
+    git status says
+Your branch is ahead of 'origin/main' by 1 commit.
+How to disconnect the local git repository from remote?
+</h2>
+<ul>
+    <li>To disconnect your local Git repository from the remote repository (origin), run git remote remove origin in your Terminal.</li>
+    <li>git remote -v
+</li>
+<li>git remote remove origin</li>
+</ul>
 </body>
 </html>
