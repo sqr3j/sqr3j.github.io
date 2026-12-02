@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <h2>Wed Dec 2 12:18:17 CET 2026</h2>
+    <h2>Format document VSCode <b>Shift + Option + F</b></h2>
+    <h2>trying to open a file on macos in textedit via 
+        cat filename | open -f
+        this is the result
+        PASSWD(5) File Formats Manual PASSWD(5)
+NNAAMMEE DDEESSCCRRIIPPTTIIOONN
+    </h2>
+<p>You are seeing doubled letters (N NA AM ME E) and garbled symbols (â€“) because the file is formatted with legacy man-page overstrike backspace sequences (N\bN) for bolding and UTF-8 encoding, which TextEdit's open -f displays as raw characters using MacRoman encoding by default.</p>
+<h2>How to Open It Cleanly in TextEdit</h2>
+<p>Pipe the file through <b>col -b</b> (which strips the backspace overstrike characters) before passing it to open -f:</p>
+<h2>Why This Happens</h2>
+<p><b>Doubled letters (N NA AM ME E)</b>: Unix man pages achieve <b>bold</b> text on old terminals by printing a character, a backspace (^H), and the same character again (N + backspace + N), and achieve underline with _\bN. col -b removes all backspaces and keeps only the final character.</p>
+<h2>This works: man 5 passwd | col -b | open -f</h2>
+<h2># Convert a man page directly to clean formatted text in TextEdit:
+man -t 5 passwd | open -f -a Preview   # Opens as a crisp PDF in Preview
+</h2>
+<p>
+    On newer versions of macOS (Monterey 12 and later), <b>man -t 5 passwd | open -f -a Preview fails silently because Apple removed built-in PostScript (.ps) rendering support from Preview</b> and man -t outputs raw PostScript, not PDF.
+</p>
+
+<h2>% cat /etc/master.passwd
+cat: /etc/master.passwd: Permission denied</h2>
+<p>
+    -rw-------  1 root  wheel  10004 Mar 20  2026 /etc/master.passwd
+</p>
+<p>
+    Prefix the command with sudo and enter your macOS administrator password:
+</p>
+</body>
+
+</html>
